@@ -7,7 +7,7 @@
     <meta name="description" content="صفحة اتصل بنا الخاصة بمصرف الرافدين">
     <title>اتصل بنا - مصرف الرافدين</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
     <script src="js/script.js" defer></script>
 </head>
 
