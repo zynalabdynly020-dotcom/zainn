@@ -1,11 +1,24 @@
-let form = document.getElementById("contactForm");
+"use strict";
 
-form.addEventListener("submit", function(event) {
+const form = document.getElementById("contactForm");
+const result = document.getElementById("result");
 
-    event.preventDefault();
+if (form && result) {
 
-    alert("تم إرسال الرسالة بنجاح");
+    form.addEventListener("submit", function(event) {
 
-    form.reset();
+        event.preventDefault();
 
-});
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+
+        result.textContent = "تم التحقق من بيانات النموذج بنجاح.";
+        result.style.color = "#176b35";
+
+        form.reset();
+
+    });
+
+}
